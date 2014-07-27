@@ -14,7 +14,6 @@ As part of the setup, you can use a spectrum viewer such as SDRSharp or GQRX. Bo
 
 ## Reading in Samples
 
-
 After capturing samples with RTL SDR, you can use
 * MATLAB / Octave - Getting started with MATLAB: [MATLAB Primer](http://itee.uq.edu.au/~engg7302/material/matlab_cog_prog.pdf)
 * GNURadio (Python/C++)
@@ -42,14 +41,14 @@ GnuRadio is a set of tools which is for communication signal processing. It feat
 * [Linux](Setting-Up-GnuRadio-in-Linux)
 * [Mac OSX](Setting-Up-GnuRadio-in-Mac-OSX)
 
-# Developing blocks for GnuRadio
-
-Some of the things we will be doing in class this semester will require your own blocks.
+After you set up Gnuradio, and you may want to develop your own blocks for it. Some of the tasks we will be doing in class this semester will require your own blocks.
 * [Guide to developing your own blocks in Gnuradio](wiki/Developing-your-own-blocks)
 
 # General Hints
 
-In this subject you should avoid "screenshots" as a way of adding figures to your assignments. Where possible vector graphics should be used. In MATLAB this is easy by using the "File > Save Figure" menu, but a little more difficult elsewhere.
+In this subject you should avoid "screenshots" as a way of adding figures to your assignments. Where possible vector graphics should be used. In MATLAB this is easy by using the "File > Save Figure" menu, or simply "Edit > Copy Figure" and paste in the destination program. In other programs, like Octave this may be a little more difficult.
+
+In the repository you may also find several code snippets used in lectures.
 
 * [Plotting Spectrum Using PWelch](Pwelch-Usage)
 * [Exporting Figures in Octave](Exporting-Figures-Octave)
