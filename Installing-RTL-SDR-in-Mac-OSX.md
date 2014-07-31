@@ -16,7 +16,7 @@ For Mac OSX, RTL SDR is most easily installed by getting a pre-packaged GQRX pac
 
 * Build using macports. After installing macports succesfully, run `port install rtl-sdr`
 * Then test the binary. Open Terminal, and type
-`/Applications/gqrx.app/Contents/MacOS/rtl_test -t`
+`rtl_test -t`
 * Similarly can run `port install gqrx` and get the GQRX visualizer.
 
 ## RTLSDR Testing
