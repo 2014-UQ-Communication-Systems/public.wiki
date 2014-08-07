@@ -37,7 +37,7 @@ Octave is a MATLAB-like matrix manipulation program. In this course all material
 
 GnuRadio is a set of tools which is for communication signal processing. It features a tool called gnuradio-companion which connects different blocks together. It is written in Python / C. Modules you write are also written in Python and/or C.
 
-* Windows - Although there are some reports of getting GnuRadio working in Windows, it seems quite difficult.
+* [Windows](Setting-Up-GnuRadio-in-Windows) - recently this is also quite possible!
 * [Linux](Setting-Up-GnuRadio-in-Linux)
 * [Mac OSX](Setting-Up-GnuRadio-in-Mac-OSX)
 
