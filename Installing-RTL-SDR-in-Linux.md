@@ -25,6 +25,12 @@ NOTE: The build gnuradio script takes a significant time to download and build a
 	`rtl_sdr -s 2e6 -f 110.9e6 -n 2e6 dump.bin`
  4. The capture samples example will capture 2 million samples (-n = number), at a sample rate of 2 megasamples/second (-s) and with a centre frequency of 110.9 MHz (-f). The samples will be stored in `dump.bin`.
 
+## Using GQRX
+
+You can also use GQRX to listen to tune into certain stations, there are two ways to do this. If GQRX just bounces around, it has hanged, and it needs to be forced quit.
+
+To install GQRX under Linux, follow the [GQRX Download Page](http://gqrx.dk/download). For Ubuntu there is a PPA that lets you install it easily. For others, you probably will need to compile from source.
+
 ### Troubleshooting
 
 Please let us know if there are any problems.
