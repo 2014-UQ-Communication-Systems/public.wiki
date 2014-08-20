@@ -62,11 +62,11 @@ After you have identified a signal in SDRSharp, you can then "stop" SDRSharp and
 
 ### Troubleshooting
 
-* For Windows 7/8, the Zadig software (which installs the USB Driver - WinUSB) needs to be run as "Administrator".
+* For Windows 7/8, the Zadig software (which installs the USB Driver - WinUSB) needs to be run as "Administrator". Or run not as Administrator worked for me.
 More Windows7/8 Hints are available [here](http://www.rtl-sdr.com/tag/zadig/)
 * If the device seems to fail, it often helps to get Windows to not "auto-load" the driver for this device.
 * If you are getting no signals in SDRSharp, adjust the gain (even use auto gain).
 * If you are getting bad signals, you may need to adjust the antenna. It is good to put the magnet of that antenna on a large metal object, and generally closer to a window/outside will give you better signals. (Some parts of the lab in 50-S202 have very poor signal quality).
 * If one of the `rtl_*` programs needs to be stopped you can stop it with `Ctrl-C`
 * Getting an error message like "usb_open error -3, Fix the device permissions" usually means that you already have one program using RTL-SDR. You need to close the other program (or at least 'stop' it if it is something like SDRSharp).
-
+* Check that your anti-virus isn't deleting any files such as libusb-1.0.dll
