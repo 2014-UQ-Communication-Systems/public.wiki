@@ -1,6 +1,9 @@
 Download the latest version of Octave (In 2014 this is version 3.8).  The octave website has a wiki entry listed here: [http://wiki.octave.org/Octave_for_Windows](http://wiki.octave.org/Octave_for_Windows)
 
+There seem to be two main versions, the "official ones" on sourceforge, and the MXE builds. The MXE builds are the most up to date - but they note that they are "unofficial builds".
+
 * [MXE-Octave](http://mxeoctave.osuv.de/) get version 3.8.1
+* [Official Octave Builds for Windows](sourceforge.net/projects/octave/files/Octave%20Windows%20binaries/)
 
 After installation test if you can run the following code:
 
