@@ -21,6 +21,11 @@ In Matlab/Octave you can use `read_complex_byte.m` (available in [this repositor
 
 * [Reading in Samples](Reading-Data-Matlab-Octave)
 
+## Converting data
+
+* For MATLAB/Octave see [Converting Data](Converting-Data) for some guides on how to convert ASCII to bits for modulation (in LSB ordering).
+* In Gnuradio, there is a `repack bits` block which does the same process.
+
 # General Hints
 
 In this subject you should avoid "screenshots" as a way of adding figures to your assignments. Where possible vector graphics should be used. In MATLAB this is easy by using the "File > Save Figure" menu, or simply "Edit > Copy Figure" and paste in the destination program. In other programs, like Octave this may be a little more difficult.
