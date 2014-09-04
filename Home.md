@@ -17,7 +17,7 @@ After capturing samples with RTL SDR, you can use
 
 After you have `dump.bin` you can read in the samples using you selected language:
 
-In Matlab/Octave you can use `read_complex_byte.m` (available in the util repository - or from Gnuradio). A little tutorial is available below:
+In Matlab/Octave you can use `read_complex_byte.m` (available in [this repository](https://github.com/UQ-Communication-Systems/public/blob/master/examples/read_complex_byte.m)). A little tutorial is available below:
 
 * [Reading in Samples](Reading-Data-Matlab-Octave)
 
